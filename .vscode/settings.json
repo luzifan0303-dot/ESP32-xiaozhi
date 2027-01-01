@@ -1,0 +1,26 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.extensionActivationMode": "always",
+  "cmake.configureOnOpen": false,
+  "cmake.configureOnEdit": false,
+  "cmake.automaticReconfigure": false,
+  "cmake.autoSelectActiveFolder": false,
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.port": "COM14",
+  "idf.currentSetup": "D:\\PerfessionalSoftware\\ESP-IDF",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3",
+    "IDF_PATH": "D:\\PerfessionalSoftware\\ESP-IDF",
+    "IDF_TOOLS_PATH": "D:\\PerfessionalSoftware\\ESP-IDF\\.tools",
+    "IDF_PYTHON_ENV_PATH": "D:\\PerfessionalSoftware\\ESP-IDF\\.tools\\python_env\\idf5.4_py3.12_env"
+  },
+  "clangd.path": "D:\\PerfessionalSoftware\\ESP-IDF\\.tools\\tools\\esp-clang\\esp-18.1.2_20240912\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=e:\\Demo\\ESP32\\00_VSCode\\xiaozhi_c\\build"
+  ],
+  "idf.flashType": "UART"
+}
