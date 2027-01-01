@@ -41,7 +41,15 @@
 xiaozhi_c/
 ├── CMakeLists.txt
 ├── sdkconfig.defaults        # 固化 ESP32-S3 / 1000Hz FreeRTOS / 16MB Flash / PSRAM
+├── docs/                     # 配套图文学习笔记
 ├── main/                     # 入口与系统状态机
 └── components/               # 模块化组件（每阶段新增一个组件）
     └── bsp_led/              # [阶段1] LED 驱动 + FreeRTOS 后台任务与队列
 ```
+
+---
+
+## 学习笔记（原理与 RTOS 知识沉淀）
+
+- [1-XL9555：I2C 寻址、16 位 IO 控制与读-改-写位运算](./docs/1-XL9555.md)
+- [2-RTOS：FreeRTOS 实战笔记（Part 1：互斥锁 Mutex）](./docs/2-RTOS.md)
