@@ -5,6 +5,9 @@ dependencies.lock
 sdkconfig
 sdkconfig.old
 
+# 本地私密配置（Wi-Fi 密码、大模型 API Key，严禁上传 GitHub）
+main/secrets.h
+
 # 编辑器与系统临时文件
 .DS_Store
 Thumbs.db
