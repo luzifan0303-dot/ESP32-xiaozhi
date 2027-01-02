@@ -11,8 +11,8 @@
 | 阶段 | 模块名称 | 核心目标 | 当前状态 | 里程碑 Tag |
 | :---: | :--- | :--- | :---: | :---: |
 | **阶段 1** | **工程搭建与 FreeRTOS 点灯** | `bsp_led` 组件 + 独立任务 + 消息队列控制 4 种状态灯效 | ![已完成](https://img.shields.io/badge/%E5%B7%B2%E5%AE%8C%E6%88%90-brightgreen) | `v0.1-stage1-led` |
-| **阶段 2** | **I2C 总线与 XL9555 扩展** | 共享 I2C 互斥锁管理、`KEY0~KEY3` 按键、蜂鸣器 `BEEP`、功放使能 `SPK_EN` | ![进行中](https://img.shields.io/badge/%E8%BF%9B%E8%A1%8C%E4%B8%AD-blue) | `v0.2-stage2-i2c-xl9555` |
-| **阶段 3** | **ES8388 音频录放闭环** | I2S 全双工 + ES8388 编解码 + MD8002A 功放，按键录音并回放 | ![待开始](https://img.shields.io/badge/%E5%BE%85%E5%BC%80%E5%A7%8B-lightgrey) | `v0.3-stage3-audio` |
+| **阶段 2** | **I2C 总线与 XL9555 扩展** | 共享 I2C 互斥锁管理、`KEY0~KEY3` 按键、蜂鸣器 `BEEP`、功放使能 `SPK_EN` | ![已完成](https://img.shields.io/badge/%E5%B7%B2%E5%AE%8C%E6%88%90-brightgreen) | `v0.2-stage2-i2c-xl9555` |
+| **阶段 3** | **ES8388 音频录放闭环** | I2S 全双工 + ES8388 编解码 + MD8002A 功放，按键录音并回放 | ![进行中](https://img.shields.io/badge/%E8%BF%9B%E8%A1%8C%E4%B8%AD-blue) | `v0.3-stage3-audio` |
 | **阶段 4** | **Wi-Fi 联网与文本大模型** | Wi-Fi STA 自动重连 + HTTPS + cJSON 串口文本对话 AI | ![待开始](https://img.shields.io/badge/%E5%BE%85%E5%BC%80%E5%A7%8B-lightgrey) | `v0.4-stage4-wifi-llm` |
 | **阶段 5** | **按键语音对话（最小可用版）** | 按住说话 → STT → LLM → TTS → 喇叭播报完整链路 | ![待开始](https://img.shields.io/badge/%E5%BE%85%E5%BC%80%E5%A7%8B-lightgrey) | `v0.5-stage5-voice-chat` |
 | **阶段 6** | **小智级体验升级** | `esp-sr` 本地唤醒词 + VAD 自动断句 + 回声消除 + WebSocket 流式打断 | ![待开始](https://img.shields.io/badge/%E5%BE%85%E5%BC%80%E5%A7%8B-lightgrey) | `v0.6-stage6-xiaozhi-full` |
@@ -44,7 +44,9 @@ xiaozhi_c/
 ├── docs/                     # 配套图文学习笔记
 ├── main/                     # 入口与系统状态机
 └── components/               # 模块化组件（每阶段新增一个组件）
-    └── bsp_led/              # [阶段1] LED 驱动 + FreeRTOS 后台任务与队列
+    ├── bsp_led/              # [阶段1] LED 驱动 + FreeRTOS 后台任务与队列
+    ├── bsp_i2c/              # [阶段2] 共享 I2C 主机总线 + 设备扫描
+    └── bsp_xl9555/           # [阶段2] XL9555 16位 IO 扩展 + 按键任务/蜂鸣器/功放开关
 ```
 
 ---
